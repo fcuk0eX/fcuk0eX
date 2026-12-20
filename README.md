@@ -21,6 +21,3 @@ Linux, terminal and driver work. I build, debug and fix systems from the command
 
 I do network installs and small IT support for home and small office setups, under FOETS.TECH. Linux and terminal work is my main focus.
 
-## Contact
-
-Email and LinkedIn are listed on my GitHub profile.
