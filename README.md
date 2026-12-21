@@ -15,7 +15,8 @@ Linux, terminal and driver work. I build, debug and fix systems from the command
 
 - Kernel 7.2 build fixes on branch `fix/parse-qualified-bounds`
 - The module builds with GCC 16 against 7.2.15 headers and produces a loadable `.ko`
-- The fixed build has not yet been tested on hardware. Joining a network still needs work in the driver's cfg80211 layer (authenticate and associate are not implemented there yet).
+- Tested on Kali Linux (kernel 7.2.15) with a Realtek RTL8822BU adapter. The module loads, joins a 5 GHz network, passes traffic, and runs monitor mode and packet injection on 2.4 and 5 GHz.
+- Joining needs `driver_param=force_connect_cmd=1` in the wpa_supplicant config, because the driver implements the connect command but not authenticate and associate. The fork README has the details.
 
 ## Services
 
