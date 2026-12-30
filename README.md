@@ -28,4 +28,17 @@ I build and debug systems from the command line: Linux, Python, and the tools th
 - Kubernetes deployment on a local cluster, then one service on a free cloud tier.
 - My local language-model work, which will be published once it is cleaned of internal detail.
 
+## How I work
+
+- Every change is backed up first, checked against its backup, and recorded in a dated changelog.
+- Commits use a GitHub no-reply identity. Pushes go only to my own forks, never to upstream projects.
+- Each project keeps a build log, its decisions, and its lessons learned.
+- Continuous integration runs the test suite on every push.
+
+## Recent verified results
+
+- Portfolio site redesign (dark palette, icon buttons, Inter and JetBrains Mono) merged to `main` on the portfolio repo.
+- local-llm-rag-lab 0.2.0: FastAPI service, Docker compose, pinned dependencies, and a green CI run on the latest commit.
+- Storage check: hashed 185 GiB across 175 files with SHA-256, with zero hash errors.
+
 Every step is recorded in the repo's `docs/BUILD-LOG.md`.
