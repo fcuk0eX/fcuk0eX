@@ -1,24 +1,31 @@
 # Yasin Jones
 
-Linux, terminal and driver work. I build, debug and fix systems from the command line, and I write the scripts and tools that keep them running.
+I build and debug systems from the command line: Linux, Python, and the tools that keep them running. I am now building applied AI engineering skills in public: local language models, retrieval-augmented generation (RAG), evaluation, and MLOps. Each project below has a dated build log, decisions and lessons learned.
 
-## What I work on
+## Projects
 
-- Linux desktop and laptop setup, from kernel headers and drivers to shell tooling
-- Porting out-of-tree Wi-Fi drivers to newer kernels, with build logs and reproducible steps
-- Local network setup: routers, VLANs, VPN and monitoring
-- Small automation tools in Python and Bash, kept simple enough to read and run
+| Project | What it is | Dates | Status |
+|---|---|---|---|
+| [prompt-grading](https://github.com/fcuk0eX/prompt-grading) | Python grader for prompt output: gates, weighted checks, human review sheets and calibration against labelled examples. Standard library only. | Nov 2026 to Dec 2026 | Public, MIT licence |
+| [88x2bu fork](https://github.com/fcuk0eX/88x2bu-20210702) | Linux 7.2 build fixes for the Realtek RTL8822BU Wi-Fi driver. Tested on Kali Linux (kernel 7.2.15): joins a 5 GHz network, passes traffic, runs monitor mode and packet injection on 2.4 and 5 GHz. | Nov 2026 to Dec 2026 | Public fork, README records test results |
+| [fbscrape](https://github.com/MEOMcGill/fbscrape) | Python scraping library for social-media research. I contributed fixes to the hybrid capture path (pull requests #35 and #36, submitted 22 Dec 2026). | Dec 2026 | Contributor |
+| [portfolio site](https://yasinjones.is-a.dev/) | Plain HTML, CSS and JavaScript portfolio, deployed to GitHub Pages with a one-step deploy script. | Oct 2026 | Live |
+| [humble-networks](https://foetstech.github.io/humble-networks/) | Website for a small network-installation and IT support business in Cape Town. Versioned releases with automated browser tests (Playwright and Chromium). | Nov 2026 to Dec 2026 | Live |
 
-## Current project
+## Skills, with the evidence
 
-[88x2bu fork](https://github.com/fcuk0eX/88x2bu-20210702) for the Realtek RTL8822BU Wi-Fi adapter.
+- **Python**: the grader above, and the scraping library contributions.
+- **Linux and the kernel**: out-of-tree driver porting and DKMS builds, debugging against kernel headers, monitor mode and packet injection tests.
+- **Shell and automation**: Bash scripts with timestamped logs, backups before every edit, and checks before reporting success.
+- **Git and GitHub**: repository hygiene, pull requests, and release and publish workflows.
+- **Testing**: automated browser tests for a live site; calibration tests for a grader.
+- **Networking**: routers, VLANs, VPN and monitoring for home and small-office setups.
 
-- Kernel 7.2 build fixes on branch `fix/parse-qualified-bounds`
-- The module builds with GCC 16 against 7.2.15 headers and produces a loadable `.ko`
-- Tested on Kali Linux (kernel 7.2.15) with a Realtek RTL8822BU adapter. The module loads, joins a 5 GHz network, passes traffic, and runs monitor mode and packet injection on 2.4 and 5 GHz.
-- Joining needs `driver_param=force_connect_cmd=1` in the wpa_supplicant config, because the driver implements the connect command but not authenticate and associate. The fork README has the details.
+## Building now (in progress, tracked in the open)
 
-## Services
+- A retrieval-augmented question-answering API in FastAPI, with Docker and automated tests.
+- An ML pipeline with scikit-learn and PyTorch, tracked in MLflow, with drift checks.
+- Kubernetes deployment on a local cluster, then one service on a free cloud tier.
+- My local language-model work, which will be published once it is cleaned of internal detail.
 
-I do network installs and small IT support for home and small office setups, under FOETS.TECH. Linux and terminal work is my main focus.
-
+Every step is recorded in the repo's `docs/BUILD-LOG.md`.
